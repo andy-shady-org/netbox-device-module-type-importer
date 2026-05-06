@@ -44,6 +44,7 @@ How to create the token, see ["Creating a personal access token."](https://docs.
 | NetBox Version | NetBox Device Type Importer Version |
 |----------------|-------------------------------------|
 | NetBox 4.5     | \>= 0.0.1                           |
+| NetBox 4.6     | \>= 0.0.3                           |
 
 ## Installation
 
